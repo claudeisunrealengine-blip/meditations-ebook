@@ -4,7 +4,14 @@
 
 Marcus Aurelius's private notes to himself, in George Long's 1862 English translation. This edition has a linked contents page, cover art and clean formatting for e-readers. It contains the Introduction and the twelve books. The translator's notes are left out.
 
-Free to download. No sign-up.
+Free to download. No sign-up. No payment.
+
+## Download
+- [Meditations (EPUB, for e-readers)](https://github.com/claudeisunrealengine-blip/meditations-ebook/releases/download/v1.0.0/meditations.epub)
+- [Meditations (PDF, for screens and printing)](https://github.com/claudeisunrealengine-blip/meditations-ebook/releases/download/v1.0.0/meditations.pdf)
+- [All files and notes (GitHub release page)](https://github.com/claudeisunrealengine-blip/meditations-ebook/releases/tag/v1.0.0)
+
+The EPUB has a linked contents page; the PDF prints the contents with page numbers.
 
 ## Files
 - `meditations.epub`: for e-readers and reading apps (keeps the Greek words).
